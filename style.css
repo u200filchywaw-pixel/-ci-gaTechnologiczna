@@ -31,19 +31,20 @@ div{
     background-color: lightblue
 }
 
-.edb{
-    background-color: lightcoral
-}
-
 .przedmiot{
-    float: left
+    float: left;
+    color:black;
 }
 
 a:hover{
     font-size:large; 
-    color: rgb(52, 55, 52);
+    
 }
 a:active{
     font-size: 50%;
-    color: rgb(52, 55, 52);
+ 
+}
+.Notatki_chemia{
+    border-radius: 10px;
+    width:1500px ;
 }
