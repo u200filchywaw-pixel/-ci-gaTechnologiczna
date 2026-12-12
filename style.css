@@ -1,25 +1,49 @@
+body{
+    background-color:rgb(253, 251, 212) ;
+}
+
+.nagłówek{
+    margin-top: 0px;
+}
+
 div{
     display: flex;
-    flex-direction: column; 
-    
-    
+    flex-direction: column;         
 }
 
 .box {
     height: 100px;
     outline: 1px solid black;
     border-radius: 10px;
-    margin: 10px 0px;
+    margin: 5px 0px;
+    text-decoration: none;
 }
+
 .chemia{
     background-color: purple;
 }
+
 .biologia{
     background-color: lightgreen;
 }
+
 .geografia{
     background-color: lightblue
 }
+
 .edb{
     background-color: lightcoral
+}
+
+.przedmiot{
+    float: left
+}
+
+a:hover{
+    font-size:large; 
+    color: rgb(52, 55, 52);
+}
+a:active{
+    font-size: 50%;
+    color: rgb(52, 55, 52);
 }
