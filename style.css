@@ -1,0 +1,25 @@
+div{
+    display: flex;
+    flex-direction: column; 
+    
+    
+}
+
+.box {
+    height: 100px;
+    outline: 1px solid black;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+.chemia{
+    background-color: purple;
+}
+.biologia{
+    background-color: lightgreen;
+}
+.geografia{
+    background-color: lightblue
+}
+.edb{
+    background-color: lightcoral
+}
